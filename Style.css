@@ -1,0 +1,163 @@
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f3f6f9;
+}
+
+/* ================= TOP BAR ================= */
+
+.top-bar{
+background:#0a2a4a;
+color:#fff;
+padding:8px 60px;
+display:flex;
+justify-content:space-between;
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+background:#0b355e;
+padding:20px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+color:#ffd400;
+font-size:26px;
+font-weight:bold;
+}
+
+.menu a{
+color:#fff;
+margin-left:25px;
+text-decoration:none;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+height:520px;
+position:relative;
+}
+
+.hero-media{
+position:absolute;
+inset:0;
+background:url("hero.jpg") center/cover no-repeat;
+}
+
+.hero-media img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+height:100%;
+display:flex;
+align-items:center;
+padding:0 60px;
+width:50%;
+color:#fff;
+}
+
+/* ================= BUTTONS ================= */
+
+.btn{
+padding:12px 30px;
+border:none;
+font-weight:bold;
+margin-right:10px;
+cursor:pointer;
+}
+
+.btn-primary{
+background:#0b355e;
+color:#fff;
+}
+
+.btn-outline{
+background:#fff;
+color:#0b355e;
+}
+
+/* ================= SERVICES ================= */
+
+.services{
+display:flex;
+gap:30px;
+justify-content:center;
+margin-top:-60px;
+padding:0 60px;
+}
+
+.service-card{
+width:320px;
+height:180px;
+position:relative;
+overflow:hidden;
+}
+
+.service-media{
+position:absolute;
+inset:0;
+background-size:cover;
+background-position:center;
+}
+
+.service-media img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.service-overlay{
+position:absolute;
+inset:0;
+background:rgba(11,53,94,.85);
+color:#fff;
+padding:25px;
+}
+
+/* ================= ABOUT ================= */
+
+.about{
+background:#fff;
+margin:80px 60px;
+padding:60px;
+display:flex;
+gap:40px;
+}
+
+.about-img{
+width:40%;
+height:350px;
+}
+
+.about-img img{
+width:100%;
+height:100%;
+object-fit:cover;
+border-radius:6px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+.services,.about{flex-direction:column;}
+.hero-content{width:100%;}
+}
+
+</style>
